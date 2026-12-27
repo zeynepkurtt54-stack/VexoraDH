@@ -1,0 +1,11 @@
+name: VexoraDh
+version: 1.0.0
+main: com.yusuf.vexoradh.VexoraDhPlugin
+api-version: "1.21"
+commands:
+  dh:
+    description: Sade Vexora yazisiyla duyuru gonderir
+    usage: /dh <mesaj>
+    permission: vexora.dh
+    permission-message: Yetkin yok.
+    
